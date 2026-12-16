@@ -1,7 +1,7 @@
 # 打包、体积与 Mac 版说明
 
 更新日期：2026-11-05  
-对应版本：v2.4.1
+对应版本：v2.4.2
 
 ---
 
@@ -9,7 +9,7 @@
 
 | 问题 | 结论 |
 |---|---|
-| Windows 版怎么发？ | 直接发 `release\AIOA-Workbench-2.4.1-portable.exe`，约 **98 MB**，双击即用。 |
+| Windows 版怎么发？ | 直接发 `release\AIOA-Workbench-2.4.2-portable.exe`，约 **98 MB**，双击即用。 |
 | Mac 版为什么容易“损坏”？ | 多半不是 GitHub 把文件弄坏，而是把 `.app` 当普通文件传仓库/用 Windows 压缩，导致符号链接和可执行权限丢失；再加上 macOS 的隔离标记。 |
 | Mac 版怎么打包最稳？ | **不要本地上传 .app**。把源码传到 GitHub，用仓库里的 `build-mac` Actions 在 macOS 机器上打包，按芯片下载 dmg/zip。 |
 | 500 多 MB 是一个安装包吗？ | 通常不是。Mac 的 `.app` 解包后约 250–320 MB，x64 + arm64 两套、再加 dmg/zip，整个 `release` 目录很容易到 500 MB。单个 dmg 一般在 100–150 MB。 |
@@ -21,7 +21,7 @@
 
 ## 1. 体积到底花在哪
 
-以 v2.4.1 的 Windows 目录版为例：
+以 v2.4.2 的 Windows 目录版为例：
 
 | 组成 | 大小 | 说明 |
 |---|---:|---|
@@ -57,7 +57,7 @@
 
 | 形态 | 文件 | 适用 |
 |---|---|---|
-| 单文件版（推荐） | `05_应用_v2\release\AIOA-Workbench-2.4.1-portable.exe` | 发给别人，双击即用 |
+| 单文件版（推荐） | `05_应用_v2\release\AIOA-Workbench-2.4.2-portable.exe` | 发给别人，双击即用 |
 | 目录版 | `05_应用_v2\release\win-unpacked\AIOA Workbench.exe` | 本机长期使用；整个 `win-unpacked` 文件夹一起拷走 |
 
 不要只发目录版里的 exe，它依赖同级的 `resources`、dll 和 `locales`。
@@ -73,7 +73,7 @@
 在 PowerShell 里：
 
 ```powershell
-Get-FileHash "release\AIOA-Workbench-2.4.1-portable.exe" -Algorithm SHA256
+Get-FileHash "release\AIOA-Workbench-2.4.2-portable.exe" -Algorithm SHA256
 ```
 
 把结果和交付清单里的 SHA256 对比即可。如果下载后大小明显小于 98 MB，说明传输被截断，重新拷贝。
@@ -146,7 +146,7 @@ Get-FileHash "release\AIOA-Workbench-2.4.1-portable.exe" -Algorithm SHA256
 
 ```bash
 cd ~/Downloads
-ditto -x -k AIOA-Workbench-2.4.1-mac-arm64.zip aioa-mac
+ditto -x -k AIOA-Workbench-2.4.2-mac-arm64.zip aioa-mac
 # 把解压出来的 AIOA Workbench.app 拖进“应用程序”
 ```
 
@@ -210,8 +210,8 @@ npm run build:mac:x64      # 只打 Intel
 
 产物在 `release/`：
 
-- `AIOA-Workbench-2.4.1-mac-arm64.dmg`
-- `AIOA-Workbench-2.4.1-mac-x64.dmg`
+- `AIOA-Workbench-2.4.2-mac-arm64.dmg`
+- `AIOA-Workbench-2.4.2-mac-x64.dmg`
 - 对应的 `.zip`
 
 注意：
@@ -285,7 +285,7 @@ GPU 是显卡。它影响的是：
 
 ### Windows
 
-- [ ] 拿 `release\AIOA-Workbench-2.4.1-portable.exe`
+- [ ] 拿 `release\AIOA-Workbench-2.4.2-portable.exe`
 - [ ] 双击运行；SmartScreen 选“更多信息 → 仍要运行”
 - [ ] 设置里填自己的 API Key，选模型
 
