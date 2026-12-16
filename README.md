@@ -4,7 +4,7 @@
 >
 > **不登录、不中转、不收费。** 所有请求由你的电脑直接发往模型服务商。
 
-当前版本：**v2.4.1**（Windows / macOS）
+当前版本：**v2.4.2**（Windows / macOS）
 
 ---
 
@@ -38,9 +38,9 @@
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
-| Windows 单文件 | `AIOA-Workbench-2.4.1-portable.exe` | 一个文件走天下，双击即用 |
+| Windows 单文件 | `AIOA-Workbench-2.4.2-portable.exe` | 一个文件走天下，双击即用 |
 | Windows 目录版 | `win-unpacked\AIOA Workbench.exe` | 整个 `win-unpacked` 文件夹一起拷走 |
-| macOS | `AIOA-Workbench-2.4.1-mac-<arch>.dmg` / `.zip` | 见下方「macOS 安装包」 |
+| macOS | `AIOA-Workbench-2.4.2-mac-<arch>.dmg` / `.zip` | 见下方「macOS 安装包」 |
 
 Windows 程序在本仓库的 **Releases** 页面下载；macOS 未签名，按下方说明打开即可。
 
