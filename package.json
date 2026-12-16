@@ -1,6 +1,6 @@
 {
   "name": "aioa-workbench",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "description": "AIOA 协同工作台 — 本地 AI Agent 与文件协同工作流控制台",
   "main": "main/main.js",
   "author": "AIOA",
